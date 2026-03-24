@@ -1,0 +1,357 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TotalCiso - Predict the Future of Institutions</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Full Page Background Image -->
+    <div class="page-background"></div>
+    
+    <!-- Background Canvas Layer with Gradient Blob -->
+    <canvas id="background-canvas"></canvas>
+    
+    <!-- Mathematical Visualization Canvas -->
+    <canvas id="math-canvas"></canvas>
+    
+    <!-- Neon Border Frame -->
+    <div class="border-frame"></div>
+    
+    <!-- Content Sections Container -->
+    <main class="content-main">
+        <!-- Hero Section -->
+        <section class="hero-section section-active" data-section="0">
+            <div class="hero-content">
+                <div class="logo-pop">TotalCiso</div>
+                <div class="hero-lemma">Engineered for Fordham's future</div>
+            </div>
+        </section>
+
+        <!-- Slide 1: Problem -->
+        <section class="content-section" data-section="1">
+            <div class="section-content">
+                <div class="statement-block">
+                    <h2 class="section-title">We are deciding the future… without seeing it.</h2>
+                    <div class="support-items">
+                        <div class="support-item">Budget cuts made without predictive insight</div>
+                        <div class="support-item">Enrollment shifts detected too late</div>
+                        <div class="support-item">External risks ignored (weather, economy, global events)</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Slide 2: Impact -->
+        <section class="content-section" data-section="2">
+            <div class="section-content">
+                <div class="statement-block">
+                    <h2 class="section-title">The smallest uncertainties create the largest losses.</h2>
+                    <div class="support-items">
+                        <div class="support-item">$3.7M average cost per university cyberattack</div>
+                        <div class="support-item">Dining overproduction → millions wasted annually</div>
+                        <div class="support-item">1% enrollment drop can remove millions in revenue</div>
+                    </div>
+                </div>
+                <div class="finance-image-container">
+                    <img src="finance.jpg" alt="Finance visualization" class="finance-image">
+                </div>
+            </div>
+        </section>
+
+        <!-- Slide 3: Core Insight -->
+        <section class="content-section" data-section="3">
+            <div class="section-content">
+                <div class="statement-block">
+                    <h2 class="section-title">Loss is not the problem.</h2>
+                    <h2 class="section-title" style="margin-top: 20px;">Blindness is.</h2>
+                    <div class="support-items">
+                        <div class="support-item">Institutions lack predictive visibility</div>
+                        <div class="support-item">Data exists—but is not used intelligently</div>
+                        <div class="support-item">Decisions rely on hindsight, not foresight</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Slide 4: Systems -->
+        <section class="content-section" data-section="4">
+            <div class="section-content">
+                <div class="statement-block">
+                    <h2 class="section-title">We built systems to remember—<br>not to foresee.</h2>
+                    <div class="support-items">
+                        <div class="support-item">Ellucian Banner → tracks historical data only</div>
+                        <div class="support-item">Microsoft 365 → productivity, not prediction</div>
+                        <div class="support-item">Oracle systems → static enterprise tools</div>
+                        <div class="support-item">Deloitte / KPMG → reactive consulting</div>
+                    </div>
+                </div>
+                <div class="computer-image-container">
+                    <img src="computer.jpg" alt="Computer systems" class="computer-image">
+                </div>
+            </div>
+        </section>
+
+        <!-- Slide 5: Gap -->
+        <section class="content-section" data-section="5">
+            <div class="section-content">
+                <div class="statement-block">
+                    <h2 class="section-title">By the time we understand… it is already too late.</h2>
+                    <div class="support-items">
+                        <div class="support-item">Reports arrive after financial damage</div>
+                        <div class="support-item">No simulation of future scenarios</div>
+                        <div class="support-item">No integration of external real-world signals</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Slide 6: Solution -->
+        <section class="content-section" data-section="6">
+            <div class="section-content">
+                <div class="statement-block">
+                    <h2 class="section-title">What if institutions could see what comes next?</h2>
+                    <div class="support-items">
+                        <div class="support-item">Predict outcomes before decisions are made</div>
+                        <div class="support-item">Simulate multiple future scenarios</div>
+                        <div class="support-item">Provide real-time risk alerts</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Slide 7: Futures -->
+        <section class="content-section" data-section="7">
+            <div class="section-content">
+                <div class="statement-block">
+                    <h2 class="section-title">Not one future—<br>thousands, simulated.</h2>
+                    <div class="support-items">
+                        <div class="support-item">Bayes' theorem → updates predictions with new data</div>
+                        <div class="support-item">Monte Carlo simulation → models thousands of scenarios</div>
+                        <div class="support-item">Continuous learning from incoming data</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Slide 8: Interactive Dashboard -->
+        <section class="content-section" data-section="8">
+            <div class="dashboard-container">
+                <!-- Dashboard Header -->
+                <div class="dashboard-header">
+                    <div class="dashboard-title">TOTALCISO INTELLIGENCE PLATFORM</div>
+                    <div class="dashboard-status">
+                        <span class="status-dot"></span>
+                        <span class="status-text">Live Data Processing</span>
+                    </div>
+                </div>
+
+                <!-- Data Sources Panel -->
+                <div class="data-sources-panel">
+                    <img src="global.jpg" alt="Global Data Visualization" class="global-image">
+                    <div class="data-sources-buttons">
+                        <div class="data-source weather-source">
+                            <div class="source-icon">🌦️</div>
+                            <div class="source-label">Weather</div>
+                            <div class="source-detail">Rain Forecast Detected - New York</div>
+                            <div class="source-response">Dining Production Adjusted<br>Food Waste Reduced</div>
+                            <svg class="distribution-graph" viewBox="0 0 140 60">
+                                <defs>
+                                    <linearGradient id="weather-grad" x1="0%" y1="0%" x2="0%" y2="100%">
+                                        <stop offset="0%" style="stop-color:#00d4ff;stop-opacity:0.8" />
+                                        <stop offset="100%" style="stop-color:#0099ff;stop-opacity:0.2" />
+                                    </linearGradient>
+                                </defs>
+                                <path d="M 0 45 L 15 35 L 30 28 L 45 22 L 60 18 L 75 22 L 90 28 L 105 35 L 120 42 L 140 48" fill="none" stroke="url(#weather-grad)" stroke-width="2.5" stroke-linecap="round"/>
+                                <path d="M 0 45 L 15 35 L 30 28 L 45 22 L 60 18 L 75 22 L 90 28 L 105 35 L 120 42 L 140 48 L 140 55 L 0 55 Z" fill="url(#weather-grad)" opacity="0.25"/>
+                                <circle cx="60" cy="18" r="3" fill="#00d4ff" opacity="0.9"/>
+                            </svg>
+                            <div class="probability-container">
+                                <div class="probability-label">Probability Impact:</div>
+                                <div class="probability-bar-wrapper">
+                                    <div class="probability-bar" style="width: 78%"></div>
+                                </div>
+                                <div class="probability-value">78%</div>
+                            </div>
+                            <svg class="connection-line" viewBox="0 0 100 100"></svg>
+                        </div>
+                        <div class="data-source cyber-source">
+                            <div class="source-icon">🔒</div>
+                            <div class="source-label">Cybersecurity</div>
+                            <div class="source-detail">Bot Traffic Increasing - High Priority</div>
+                            <div class="source-response">Security Protocol Activated<br>Network Monitoring Intensified</div>
+                            <svg class="distribution-graph" viewBox="0 0 140 60">
+                                <defs>
+                                    <linearGradient id="cyber-grad" x1="0%" y1="0%" x2="0%" y2="100%">
+                                        <stop offset="0%" style="stop-color:#00d4ff;stop-opacity:0.8" />
+                                        <stop offset="100%" style="stop-color:#0099ff;stop-opacity:0.2" />
+                                    </linearGradient>
+                                </defs>
+                                <path d="M 0 50 L 15 40 L 30 25 L 45 15 L 60 12 L 75 18 L 90 32 L 105 42 L 120 48 L 140 52" fill="none" stroke="url(#cyber-grad)" stroke-width="2.5" stroke-linecap="round"/>
+                                <path d="M 0 50 L 15 40 L 30 25 L 45 15 L 60 12 L 75 18 L 90 32 L 105 42 L 120 48 L 140 52 L 140 55 L 0 55 Z" fill="url(#cyber-grad)" opacity="0.25"/>
+                                <circle cx="60" cy="12" r="3" fill="#ff4444" opacity="0.9"/>
+                            </svg>
+                            <div class="probability-container">
+                                <div class="probability-label">Probability Breach:</div>
+                                <div class="probability-bar-wrapper">
+                                    <div class="probability-bar" style="width: 65%"></div>
+                                </div>
+                                <div class="probability-value">65%</div>
+                            </div>
+                            <svg class="connection-line" viewBox="0 0 100 100"></svg>
+                        </div>
+                        <div class="data-source global-source">
+                            <div class="source-icon">🌍</div>
+                            <div class="source-label">Global Data</div>
+                            <div class="source-detail">Supply Chain Disruption - Japan</div>
+                            <div class="source-response">Risk Model Updated<br>Supply Forecast Adjusted</div>
+                            <svg class="distribution-graph" viewBox="0 0 140 60">
+                                <defs>
+                                    <linearGradient id="global-grad" x1="0%" y1="0%" x2="0%" y2="100%">
+                                        <stop offset="0%" style="stop-color:#00d4ff;stop-opacity:0.8" />
+                                        <stop offset="100%" style="stop-color:#0099ff;stop-opacity:0.2" />
+                                    </linearGradient>
+                                </defs>
+                                <path d="M 0 48 L 15 38 L 30 26 L 45 16 L 60 14 L 75 16 L 90 26 L 105 38 L 120 46 L 140 50" fill="none" stroke="url(#global-grad)" stroke-width="2.5" stroke-linecap="round"/>
+                                <path d="M 0 48 L 15 38 L 30 26 L 45 16 L 60 14 L 75 16 L 90 26 L 105 38 L 120 46 L 140 50 L 140 55 L 0 55 Z" fill="url(#global-grad)" opacity="0.25"/>
+                                <circle cx="60" cy="14" r="3" fill="#00d4ff" opacity="0.9"/>
+                            </svg>
+                            <div class="probability-container">
+                                <div class="probability-label">Probability Disruption:</div>
+                                <div class="probability-bar-wrapper">
+                                    <div class="probability-bar" style="width: 82%"></div>
+                                </div>
+                                <div class="probability-value">82%</div>
+                            </div>
+                            <svg class="connection-line" viewBox="0 0 100 100"></svg>
+                        </div>
+                        <div class="data-source financial-source">
+                            <div class="source-icon">💰</div>
+                            <div class="source-label">Financial</div>
+                            <div class="source-detail">Interest Rate Change - Federal Reserve</div>
+                            <div class="source-response">Budget Allocation Adjusted<br>Investment Strategy Optimized</div>
+                            <svg class="distribution-graph" viewBox="0 0 140 60">
+                                <defs>
+                                    <linearGradient id="financial-grad" x1="0%" y1="0%" x2="0%" y2="100%">
+                                        <stop offset="0%" style="stop-color:#00d4ff;stop-opacity:0.8" />
+                                        <stop offset="100%" style="stop-color:#0099ff;stop-opacity:0.2" />
+                                    </linearGradient>
+                                </defs>
+                                <path d="M 0 42 L 15 35 L 30 28 L 45 22 L 60 20 L 75 24 L 90 30 L 105 38 L 120 44 L 140 48" fill="none" stroke="url(#financial-grad)" stroke-width="2.5" stroke-linecap="round"/>
+                                <path d="M 0 42 L 15 35 L 30 28 L 45 22 L 60 20 L 75 24 L 90 30 L 105 38 L 120 44 L 140 48 L 140 55 L 0 55 Z" fill="url(#financial-grad)" opacity="0.25"/>
+                                <circle cx="60" cy="20" r="3" fill="#ffd700" opacity="0.9"/>
+                            </svg>
+                            <div class="probability-container">
+                                <div class="probability-label">Probability Volatility:</div>
+                                <div class="probability-bar-wrapper">
+                                    <div class="probability-bar" style="width: 71%"></div>
+                                </div>
+                                <div class="probability-value">71%</div>
+                            </div>
+                            <svg class="connection-line" viewBox="0 0 100 100"></svg>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Main Dashboard Area -->
+                <div class="dashboard-main">
+                    <!-- System Initialization Status -->
+                    <div class="init-status">
+                        <div class="init-text">Connecting to data sources…</div>
+                    </div>
+
+                    <!-- Data Stream Visualization -->
+                    <canvas id="dashboard-canvas"></canvas>
+                </div>
+            </div>
+        </section>
+
+        <!-- Slide 9: Detection -->
+        <section class="content-section" data-section="9">
+            <div class="section-content">
+                <div class="statement-block">
+                    <h2 class="section-title">See failure… before it happens.</h2>
+                    <div class="support-items">
+                        <div class="support-item">Identify financial risks early</div>
+                        <div class="support-item">Detect inefficiencies in operations</div>
+                        <div class="support-item">Optimize resource allocation</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Slide 10: Efficiency -->
+        <section class="content-section" data-section="10">
+            <div class="section-content">
+                <div class="statement-block">
+                    <h2 class="section-title">Efficiency is not just savings—<br>it is opportunity.</h2>
+                    <div class="support-items">
+                        <div class="support-item">Recovered funds → scholarships</div>
+                        <div class="support-item">Reduced food waste → community redistribution</div>
+                        <div class="support-item">More stable institutional growth</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Slide 11: Market -->
+        <section class="content-section" data-section="11">
+            <div class="section-content">
+                <div class="statement-block">
+                    <h2 class="section-title">Global Market</h2>
+                    <div class="impact-grid">
+                        <div class="impact-item">
+                            <div class="impact-number" data-value="4000" data-display="4,000">0</div>
+                            <div class="impact-label">U.S. colleges</div>
+                        </div>
+                        <div class="impact-item">
+                            <div class="impact-number" data-value="20000" data-display="20,000">0</div>
+                            <div class="impact-label">universities</div>
+                        </div>
+                        <div class="impact-item">
+                            <div class="impact-number" data-display="$1B+">0</div>
+                            <div class="impact-label">1 billion dollar market</div>
+                        </div>
+                    </div>
+                </div>
+                <div class="world-image-container">
+                    <img src="mundo.jpg" alt="Global map" class="world-image">
+                </div>
+            </div>
+        </section>
+
+        <!-- Slide 12: Scale -->
+        <section class="content-section" data-section="12">
+            <div class="section-content">
+                <div class="statement-block">
+                    <h2 class="section-title">Prove it once.<br>Scale it everywhere.</h2>
+                    <div class="support-items">
+                        <div class="support-item">Start at Fordham</div>
+                        <div class="support-item">Expand globally</div>
+                        <div class="support-item">License insights</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Slide 13: Closing -->
+        <section class="content-section closing-section" data-section="13">
+            <div class="section-content">
+                <div class="closing-statement">
+                    <h2 class="closing-title">The future does not belong to those who react the fastest<br>but to those who can see it early on.</h2>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Navigation Bar -->
+    <div id="slide-bar">
+        <button id="prev-btn" class="nav-btn">← PREV</button>
+        <div class="slide-counter"><span id="slide-counter">0</span> / 13</div>
+        <button id="next-btn" class="nav-btn">NEXT →</button>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
